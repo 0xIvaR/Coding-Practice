@@ -1,0 +1,21 @@
+# Core dependencies for 100 Days of Python
+# Add packages as you progress through the challenge
+
+# Data Analysis (for later days)
+# pandas
+# numpy
+
+# Visualization (for later days)
+# matplotlib
+# seaborn
+
+# Web Development (for later days)
+# flask
+# requests
+
+# Testing
+# pytest
+
+# Code Quality
+# black
+# flake8
